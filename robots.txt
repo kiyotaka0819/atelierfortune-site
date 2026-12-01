@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kiyotaka0819.github.io/atelierfortune-site/sitemap.xml
