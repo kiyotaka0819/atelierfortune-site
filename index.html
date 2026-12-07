@@ -57,7 +57,9 @@
     { "@type": "Question", "name": "営業時間を教えてください。", "acceptedAnswer": { "@type": "Answer", "text": "10:00～20:00です。時間外のご相談にも応じられる場合がありますので、お電話でご相談ください。" } },
     { "@type": "Question", "name": "お店はどこにありますか？", "acceptedAnswer": { "@type": "Answer", "text": "〒850-0031 長崎市桜町5-6 森ビル1階です。長崎駅から車で5分、桜町電停から徒歩3分、長崎桜町郵便局の2件隣にあります。" } },
     { "@type": "Question", "name": "どんな相談ができますか？", "acceptedAnswer": { "@type": "Answer", "text": "恋愛・結婚、仕事・転職、家族のこと、亡き方への供養や人生の節目の悩みなど、幅広くご相談いただけます。姓名判断では赤ちゃんの命名や改名、店名・会社名のご相談も承ります。" } },
-    { "@type": "Question", "name": "出張鑑定はありますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい、出張鑑定も承っています。場所や人数によって条件が変わりますので、詳しくはお電話でお問い合わせください。" } }
+    { "@type": "Question", "name": "出張鑑定はありますか？", "acceptedAnswer": { "@type": "Answer", "text": "はい、出張鑑定も承っています。場所や人数によって条件が変わりますので、詳しくはお電話でお問い合わせください。" } },
+    { "@type": "Question", "name": "駐車場はありますか？", "acceptedAnswer": { "@type": "Answer", "text": "お車でお越しの際は、お店の近くの100円パーキングをご利用ください。長崎駅から車で5分、桜町電停から徒歩3分です。" } },
+    { "@type": "Question", "name": "初めてでも大丈夫ですか？", "acceptedAnswer": { "@type": "Answer", "text": "はい、初めての方も多くいらっしゃいます。初めての方には特に丁寧に総合鑑定いたしますので、緊張なさらずお越しください。ご予約はお電話で承っています。" } }
   ]
 }
 </script>
@@ -126,6 +128,13 @@ header.scrolled{background:rgba(20,16,42,.97);box-shadow:0 4px 24px rgba(0,0,0,.
 .faq-list summary::after{content:"＋";position:absolute;right:4px;color:var(--gold);font-family:"Noto Sans JP",sans-serif}
 .faq-list details[open ] summary::after{content:"－"}
 .faq-list .a{padding:2px 2px 18px;color:#453d5c;line-height:2.1;font-family:"Shippori Mincho",serif;letter-spacing:.03em}
+.voices-sec{background:var(--paper)}
+.voice-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:920px;margin:0 auto}
+.voice-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px 30px;text-align:left;box-shadow:0 2px 10px rgba(20,16,42,.05)}
+.voice-card .mark{font-family:"Cormorant Garamond",serif;font-size:2.4rem;line-height:.6;color:var(--gold);margin-bottom:14px}
+.voice-card p{font-family:"Shippori Mincho",serif;letter-spacing:.03em;line-height:2.05;color:#453d5c}
+.voice-card p strong{color:var(--ink)}
+@media(max-width:700px){.voice-grid{grid-template-columns:1fr}}
 .hero .sub .nb{white-space:nowrap}
 @media(max-width:640px){.hero .sub .dot{display:none}.hero .sub .nb{display:block}}
 .hero .sub{font-family:"Shippori Mincho",serif;font-size:clamp(1.05rem,2.6vw,1.45rem);letter-spacing:.22em;line-height:2.3;text-shadow:0 2px 12px rgba(0,0,0,.6)}
@@ -490,6 +499,21 @@ footer small{opacity:.65;font-size:.8rem}
   </div>
 </section>
 
+<section class="voices-sec" id="voices">
+  <div class="wrap">
+    <p class="eyebrow">Voices</p>
+    <h2 class="sec-title">お客様の声</h2>
+    <div class="ornament"><i></i></div>
+    <p class="sec-lead">初めて体験された方からは、「本当によく当たる」と驚きの声をいただいています。鑑定を受けた方の反応の一部をご紹介します。</p>
+    <div class="voice-grid">
+      <div class="voice-card"><div class="mark">&ldquo;</div><p>「<strong>怖いくらい言い当てられた</strong>」とよく言われます。ご本人がまだ言葉にできていないことまで、鑑定で浮かび上がることがあります。</p></div>
+      <div class="voice-card"><div class="mark">&ldquo;</div><p>アドバイスはその方に合わせて丁寧にお伝えしますので、「<strong>よく納得できた</strong>」と安心していただけるようです。</p></div>
+      <div class="voice-card"><div class="mark">&ldquo;</div><p>たった一人で悩み苦しんでいた方が、的確なアドバイスに<strong>生き返ったように人生の再出発</strong>をされました。</p></div>
+      <div class="voice-card"><div class="mark">&ldquo;</div><p>ご自分である程度の結論が出ている方も、鑑定結果に満足され、「<strong>安心して先に進める</strong>」とおっしゃっていました。</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="faq-sec" id="faq">
   <div class="wrap">
     <p class="eyebrow">FAQ</p>
@@ -519,6 +543,14 @@ footer small{opacity:.65;font-size:.8rem}
       <details>
         <summary>出張鑑定はありますか？</summary>
         <p class="a">はい、出張鑑定も承っています。場所や人数によって条件が変わりますので、詳しくはお電話でお問い合わせください。</p>
+      </details>
+      <details>
+        <summary>駐車場はありますか？</summary>
+        <p class="a">お車でお越しの際は、お店の近くの100円パーキングをご利用ください。長崎駅から車で5分、桜町電停から徒歩3分です。</p>
+      </details>
+      <details>
+        <summary>初めてでも大丈夫ですか？</summary>
+        <p class="a">はい、初めての方も多くいらっしゃいます。初めての方には特に丁寧に総合鑑定いたしますので、緊張なさらずお越しください。ご予約はお電話で承っています。</p>
       </details>
     </div>
   </div>
